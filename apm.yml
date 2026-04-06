@@ -1,0 +1,7 @@
+name: primeng-angular
+version: 1.0.0
+description: PrimeNG guidance for Angular applications, including theming, component setup, and configuration.
+author: Juan Manuel Tartaglia
+license: MIT
+type: skill
+target: all
